@@ -9,8 +9,18 @@
     Так стили написанные ниже будут иметь больший вес,
     чем стили в медиазапросе предпочтений пользователя
   */
+  --color-background: #000028;
+  --color-text: #f1b2ce;
+  --color-accent: #ff0070;
+  --color-heading: #ff0070;
+  --color-decor-text: #000028;
+  --color-logo: #db00ff;
+  --color-control: #ff0070;
+  --color-control-hover: rgb(255 0 112 / 0.5);
+  --color-corner: #ff0070;
+  --cover-image: url(../images/cover-image-dark.png);
 }
 
-.theme-dark .page {
-  /* Вам также нужно будет написать ряд подобных селекторов */
+.theme-dark .header__rec {
+  display: inline-flex;
 }
